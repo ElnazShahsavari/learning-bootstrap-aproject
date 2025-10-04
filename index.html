@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elnaz</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="assets/stayle/stayle.css">
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+    rel="stylesheet">
+  <!-- icon -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body class="raleway">
+  <!-- staart nav -->
+  <nav class="bg-white py-3 fixed-top">
+    <div class="container d-flex justify-content-between align-content-center">
+      <a href="#" class="fw-bold text-decoration-none fs-3 text-black">MULTI</a>
+      <ul class="nav d-none d-lg-flex">
+        <li class="nav-item"><a href="#" class="nav-link text-danger">Home</a></li>
+        <li class="nav-item"><a href="#" class="nav-link text-black link-danger">About</a></li>
+        <li class="nav-item"><a href="#" class="nav-link text-black link-danger">Services</a></li>
+        <li class="nav-item"><a href="#" class="nav-link text-black link-danger">Protfolio</a></li>
+        <li class="nav-item"><a href="#" class="nav-link text-black link-danger">Team</a></li>
+        <li class="nav-item my-dropdown dropdown">
+          <a href="#" class="nav-link dropdown-toggle text-black">dropdown</a>
+          <ul class="dropdown-menu">
+            <li><a href="#" class="dropdown-item">dropdown 1</a></li>
+            <li class="nav-item my-drop dropdown">
+              <a href="#" class="nav-link dropdown-toggle text-black">deep dropdown</a>
+              <!-- <ul class="dropdown-menu">
+                <li class="dropdown-item"><a href="#" class="nav-link text-black link-danger">Deep dropdown 1</a></li>
+                <li class="dropdown-item"><a href="#" class="nav-link text-black link-danger">Deep dropdown 2</a></li>
+                <li class="dropdown-item"><a href="#" class="nav-link text-black link-danger">Deep dropdown 3</a></li>
+                <li class="dropdown-item"><a href="#" class="nav-link text-black link-danger">Deep dropdown 4</a></li>
+                <li class="dropdown-item"><a href="#" class="nav-link text-black link-danger">Deep dropdown 5</a></li>
+              </ul> -->
+            </li>
+            <li><a href="#" class="dropdown-item">dropdown 2</a></li>
+            <li><a href="#" class="dropdown-item">dropdown 3</a></li>
+            <li><a href="#" class="dropdown-item">dropdown 4</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a href="#" class="nav-link text-black link-danger">Contact</a></li>
+        <li class="nav-item"><a href="#" class="btn btn-danger px-3">Get start</a></li>
+      </ul>
+
+      <!-- Offcanvas Sidebar -->
+      <div class="offcanvas offcanvas-start" id="demo">
+        <div class="offcanvas-header">
+          <h1 class="offcanvas-title">Multi</h1>
+          <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="nav flex-column">
+            <li class="nav-item"><a href="#" class="nav-link text-danger">Home</a></li>
+            <li class="nav-item"><a href="#" class="nav-link text-black link-danger">About</a></li>
+            <li class="nav-item"><a href="#" class="nav-link text-black link-danger">Services</a></li>
+            <li class="nav-item"><a href="#" class="nav-link text-black link-danger">Protfolio</a></li>
+            <li class="nav-item"><a href="#" class="nav-link text-black link-danger">Team</a></li>
+            <li class="nav-item my-dropdown dropdown">
+              <a href="#" class="nav-link dropdown-toggle text-black">dropdown</a>
+              <ul class="dropdown-menu">
+                <li><a href="#" class="dropdown-item">dropdown 1</a></li>
+                <li class="nav-item my-drop dropdown">
+                  <a href="#" class="nav-link dropdown-toggle text-black">deep dropdown</a>
+                  <!-- <ul class="dropdown-menu">
+                    <li class="dropdown-item"><a href="#" class="nav-link text-black link-danger">Deep dropdown 1</a></li>
+                    <li class="dropdown-item"><a href="#" class="nav-link text-black link-danger">Deep dropdown 2</a></li>
+                    <li class="dropdown-item"><a href="#" class="nav-link text-black link-danger">Deep dropdown 3</a></li>
+                    <li class="dropdown-item"><a href="#" class="nav-link text-black link-danger">Deep dropdown 4</a></li>
+                    <li class="dropdown-item"><a href="#" class="nav-link text-black link-danger">Deep dropdown 5</a></li>
+                  </ul> -->
+                </li>
+                <li><a href="#" class="dropdown-item">dropdown 2</a></li>
+                <li><a href="#" class="dropdown-item">dropdown 3</a></li>
+                <li><a href="#" class="dropdown-item">dropdown 4</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a href="#" class="nav-link text-black link-danger">Contact</a></li>
+            <li class="nav-item"><a href="#" class="btn btn-danger px-3">Get start</a></li>
+          </ul>
+
+        </div>
+      </div>
+
+      <!-- Button to open the offcanvas sidebar -->
+      <button class="btn btn-danger d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#demo">
+        <i class="bi bi-list-task"></i>
+      </button>
+    </div>
+  </nav>
+  <!-- end nav -->
+  <!-- start header -->
+  <header class="bg-slide p-100">
+    <div class="container text-white">
+      <h1>Temporibus autem quibusdam</h1>
+      <p>vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed
+        quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt omnis iste natus error sit voluptatem
+        accusantium.</p>
+      <button class="btn btn-danger">get start</button>
+    </div>
+  </header>
+  <!-- end header -->
+  <!-- start about -->
+  <section class="py-5">
+    <div class="container">
+      <div class="sec-top">
+        <div class=" d-flex align-items-center">
+          <span class="text-muted small text-uppercase">about</span>
+          <span class="bg-danger ms-3 my-line"></span>
+        </div>
+        <h2 class="fw-bold ">LEARN MORE ABOUT US</h2>
+      </div>
+
+      <Div class="py-5 row row-cols-1 row-cols-md-2">
+        <div class="col my-3">
+          <div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+              dolore magna aliqua.</p>
+            <div>
+              <span><i class="bi bi-check2-circle text-danger"></i>Ullamco laboris nisi ut aliquip ex ea commodo
+                consequat.</span><br>
+              <span><i class="bi bi-check2-circle text-danger"></i>Duis aute irure dolor in reprehenderit in voluptate
+                velit</span><br>
+              <span><i class="bi bi-check2-circle text-danger"></i>Ullamco laboris nisi ut aliquip ex ea
+                commodo</span><br>
+            </div>
+          </div>
+        </div>
+        <div class="col my-3">
+          <div>
+            <p>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+              voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+              proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <a href="#" class="btn btn-danger px-4">read more<i class="bi bi-arrow-right ms-2"></i></a>
+          </div>
+        </div>
+      </Div>
+
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 py-5 my-5">
+        <div class="col my-3">
+          <div
+            class="bg-white d-flex flex-column align-items-center justify-content-between shadow py-3 position-relative">
+            <div
+              class="about-icon-box shadow d-flex justify-content-center align-items-center rounded-circle fs-3 bg-white">
+              <i class="bi bi-emoji-smile text-danger"></i>
+            </div>
+            <span class="fw-bold fs-1 roboto">232</span>
+            <span class="text-dark">Happy Clients</span>
+          </div>
+        </div>
+
+        <div class="col my-3">
+          <div
+            class="bg-white d-flex flex-column align-items-center justify-content-between shadow py-3 position-relative">
+            <div
+              class="about-icon-box shadow d-flex justify-content-center align-items-center rounded-circle fs-3 bg-white">
+              <i class="bi bi-journal-richtext text-danger"></i>
+            </div>
+            <span class="fw-bold fs-1 roboto">521</span>
+            <span class="text-dark">Projects</span>
+          </div>
+        </div>
+
+        <div class="col my-3">
+          <div
+            class="bg-white d-flex flex-column align-items-center justify-content-between shadow py-3 position-relative">
+            <div
+              class="about-icon-box shadow d-flex justify-content-center align-items-center rounded-circle fs-3 bg-white">
+              <i class="bi bi-headset text-danger"></i>
+            </div>
+            <span class="fw-bold fs-1 roboto">1463</span>
+            <span class="text-dark">Hours Of Support</span>
+          </div>
+        </div>
+
+        <div class="col my-3">
+          <div
+            class="bg-white d-flex flex-column align-items-center justify-content-between shadow py-3 position-relative">
+            <div
+              class="about-icon-box shadow d-flex justify-content-center align-items-center rounded-circle fs-3 bg-white">
+              <i class="bi bi-people text-danger"></i>
+            </div>
+            <span class="fw-bold fs-1 roboto">15</span>
+            <span class="text-dark">Hard Workers</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 justify-content-center">
+        <div class="col my-3">
+          <span class="fw-bold fs-5">Quasi eaque omnis</span>
+          <p class="text-muted small poppins">Eius non minus autem soluta ut ui labore omnis quisquam corrupti autem
+            odit voluptas quos commodi magnam occaecati.</p>
+          <SPan class="text-muted small poppins d-block"><i class="bi bi-check2 text-danger"></i> Ullamco laboris nisi
+            ut aliquip</SPan>
+          <SPan class="text-muted small poppins d-block"><i class="bi bi-check2 text-danger"></i> Duis aute irure dolor
+            in reprehenderit</SPan>
+          <SPan class="text-muted small poppins d-block"><i class="bi bi-check2 text-danger"></i> Ullamco laboris nisi
+            ut aliquip ex ea</SPan>
+        </div>
+        <div class="col my-3">
+          <span class="fw-bold fs-5">Et nemo dolores consectetur</span>
+          <p class="text-muted small poppins">Ducimus ea quam et occaecati est. Temporibus in soluta labore voluptates
+            aut. Et sit soluta non repellat sed quia dire plovers tradoria</p>
+          <SPan class="text-muted small poppins d-block"><i class="bi bi-check2 text-danger"></i> Enim temporibus
+            maiores eligendi</SPan>
+          <SPan class="text-muted small poppins d-block"><i class="bi bi-check2 text-danger"></i> Ut maxime ut quibusdam
+            quam qui</SPan>
+          <SPan class="text-muted small poppins d-block"><i class="bi bi-check2 text-danger"></i> Officiis aspernatur in
+            officiis</SPan>
+        </div>
+        <div class="col my-3">
+          <span class="fw-bold fs-5">Staque laboriosam modi</span>
+          <p class="text-muted small poppins">Velit eos error et dolor omnis voluptates nobis tenetur sed enim nihil
+            vero qui suscipit ipsum at magni. Ipsa architecto consequatur aliquam</p>
+          <SPan class="text-muted small poppins d-block"><i class="bi bi-check2 text-danger"></i> Quis voluptates
+            laboriosam numquam</SPan>
+          <SPan class="text-muted small poppins d-block"><i class="bi bi-check2 text-danger"></i> Debitis eos est est
+            corrupti</SPan>
+        </div>
+        <div class="col my-3">
+          <span class="fw-bold fs-5">Dignissimos suscipit iste</span>
+          <p class="text-muted small poppins">Molestiae occaecati assumenda quia saepe nobis recusandae at dicta ducimus
+            sequi numquam commodi est in consequatur ea magnam quia itaque</p>
+          <SPan class="text-muted small poppins d-block"><i class="bi bi-check2 text-danger"></i> Veritatis qui
+            reprehenderit quis</SPan>
+          <SPan class="text-muted small poppins d-block"><i class="bi bi-check2 text-danger"></i> Accusantium vel
+            numquam sunt minus</SPan>
+          <SPan class="text-muted small poppins d-block"><i class="bi bi-check2 text-danger"></i> Voluptatem pariatur
+            est sationem</SPan>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- end about -->
+  <!-- start Services -->
+  <section class="py-5">
+    <div class="container">
+      <div class="sec-top pb-4">
+        <div class=" d-flex align-items-center">
+          <span class="text-muted small text-uppercase">Services</span>
+          <span class="bg-danger ms-3 my-line"></span>
+        </div>
+        <h2 class="fw-bold ">Check Our Services</h2>
+      </div>
+
+      <div class="py-4 row row-cols-1 row-cols-sm-2 row-cols-md-3">
+        <div class="col my-2 h-100">
+          <div class="py-5 px-2 Services-item d-flex flex-column align-items-center justify-content-center text-center">
+            <div
+              class="Services-icon text-white rounded d-flex justify-content-center align-items-center fs-3 bg-danger">
+              <i class="bi bi-activity"></i>
+            </div>
+            <span class="h4 py-3 fw-bold">Nesciunt Mete</span>
+            <p>Provident nihil minus qui consequatur non omnis maiores. Eos accusantium minus dolores iure perferendis
+              tempore et consequatur.</p>
+          </div>
+        </div>
+        <div class="col my-2 h-100">
+          <div class="py-5 px-2 Services-item d-flex flex-column align-items-center justify-content-center text-center">
+            <div
+              class="Services-icon text-white rounded d-flex justify-content-center align-items-center fs-3 bg-danger">
+              <i class="bi bi-broadcast"></i>
+            </div>
+            <span class="h4 py-3 fw-bold">Eosle Commodi</span>
+            <p>Ut autem aut autem non a. Sint sint sit facilis nam iusto sint. Libero corrupti neque eum hic non ut
+              nesciunt dolorem.</p>
+          </div>
+        </div>
+        <div class="col my-2 h-100">
+          <div class="py-5 px-2 Services-item d-flex flex-column align-items-center justify-content-center text-center">
+            <div
+              class="Services-icon text-white rounded d-flex justify-content-center align-items-center fs-3 bg-danger">
+              <i class="bi bi-easel"></i>
+            </div>
+            <span class="h4 py-3 fw-bold">Ledo Markt</span>
+            <p>Ut excepturi voluptatem nisi sed. Quidem fuga consequatur. Minus ea aut. Vel qui id voluptas adipisci eos
+              earum corrupti.</p>
+          </div>
+        </div>
+        <div class="col my-2 h-100">
+          <div class="py-5 px-2 Services-item d-flex flex-column align-items-center justify-content-center text-center">
+            <div
+              class="Services-icon text-white rounded d-flex justify-content-center align-items-center fs-3 bg-danger">
+              <i class="bi bi-bounding-box-circles"></i>
+            </div>
+            <span class="h4 py-3 fw-bold">Asperiores Commodit</span>
+            <p>Non et temporibus minus omnis sed dolor esse consequatur. Cupiditate sed error ea fuga sit provident
+              adipisci neque.</p>
+          </div>
+        </div>
+        <div class="col my-2 h-100">
+          <div class="py-5 px-2 Services-item d-flex flex-column align-items-center justify-content-center text-center">
+            <div
+              class="Services-icon text-white rounded d-flex justify-content-center align-items-center fs-3 bg-danger">
+              <i class="bi bi-calendar4-week"></i>
+            </div>
+            <span class="h4 py-3 fw-bold">Velit Doloremque</span>
+            <p>Cumque et suscipit saepe. Est maiores autem enim facilis ut aut ipsam corporis aut. Sed animi at autem
+              alias eius labore.</p>
+          </div>
+        </div>
+        <div class="col my-2 h-100">
+          <div class="py-5 px-2 Services-item d-flex flex-column align-items-center justify-content-center text-center">
+            <div
+              class="Services-icon text-white rounded d-flex justify-content-center align-items-center fs-3 bg-danger">
+              <i class="bi bi-chat-square-text"></i>
+            </div>
+            <span class="h4 py-3 fw-bold">Dolori Architecto</span>
+            <p>Hic molestias ea quibusdam eos. Fugiat enim doloremque aut neque non et debitis iure. Corrupti recusandae
+              ducimus enim.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- end Services -->
+  <!-- start Testimonials -->
+  <section class="bg-gray py-5">
+    <div class="container">
+      <div class="sec-top">
+        <div class=" d-flex align-items-center">
+          <span class="text-muted small text-uppercase">Testimonials</span>
+          <span class="bg-danger ms-3 my-line"></span>
+        </div>
+        <h2 class="fw-bold ">Check Our Testimonials</h2>
+      </div>
+
+      <div>
+        <!-- Carousel -->
+        <div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+          <!-- Indicators/dots -->
+          <div class="carousel-indicators mt-5  feedback-inicator">
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+          </div>
+
+          <!-- The slideshow/carousel -->
+          <div class="carousel-inner my-5">
+            <div class="carousel-item active">
+              <div class="row row-cols-1 row-cols-md-2">
+                <div class="col my-2">
+                  <div class="bg-white ms-5 slider-item position-relative shadow py-4 pe-3 ps-4">
+                    <img class="slider-img position-absolute" src="assets/img/slider-2/testimonials-1.jpg" alt="">
+                    <span class="ms-3 d-block fw-bold">Saul Goodman</span>
+                    <span class=" ms-3 text-muted small ">Ceo & Founder</span>
+                    <div class="py-1 ms-3">
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                    </div>
+                    <p><i class="bi bi-quote red-light"></i>Proin iaculis purus consequat sem cure digni ssim donec
+                      porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et.
+                      Maecen aliquam, risus at semper.<i class="bi bi-quote red-light"></i></p>
+                  </div>
+                </div>
+                <div class="col my-2">
+                  <div class="bg-white ms-5 slider-item position-relative shadow py-4 pe-3 ps-4">
+                    <img class="slider-img position-absolute" src="assets/img/slider-2/testimonials-3.jpg" alt="">
+                    <span class="ms-3 d-block fw-bold">Saul Goodman</span>
+                    <span class=" ms-3 text-muted small ">Ceo & Founder</span>
+                    <div class="py-1 ms-3">
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                    </div>
+                    <p><i class="bi bi-quote red-light"></i>Proin iaculis purus consequat sem cure digni ssim donec
+                      porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et.
+                      Maecen aliquam, risus at semper.<i class="bi bi-quote red-light"></i></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="row row-cols-1 row-cols-md-2">
+                <div class="col my-2">
+                  <div class="bg-white ms-5 slider-item position-relative shadow py-4 pe-3 ps-4">
+                    <img class="slider-img position-absolute" src="assets/img/slider-2/testimonials-3.jpg" alt="">
+                    <span class="ms-3 d-block fw-bold">Saul Goodman</span>
+                    <span class=" ms-3 text-muted small ">Ceo & Founder</span>
+                    <div class="py-1 ms-3">
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                    </div>
+                    <p><i class="bi bi-quote red-light"></i>Proin iaculis purus consequat sem cure digni ssim donec
+                      porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et.
+                      Maecen aliquam, risus at semper.<i class="bi bi-quote red-light"></i></p>
+                  </div>
+                </div>
+                <div class="col my-2">
+                  <div class="bg-white ms-5 slider-item position-relative shadow py-4 pe-3 ps-4">
+                    <img class="slider-img position-absolute" src="assets/img/slider-2/testimonials-4.jpg" alt="">
+                    <span class="ms-3 d-block fw-bold">Saul Goodman</span>
+                    <span class=" ms-3 text-muted small ">Ceo & Founder</span>
+                    <div class="py-1 ms-3">
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                    </div>
+                    <p><i class="bi bi-quote red-light"></i>Proin iaculis purus consequat sem cure digni ssim donec
+                      porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et.
+                      Maecen aliquam, risus at semper.<i class="bi bi-quote red-light"></i></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="row row-cols-1 row-cols-md-2">
+                <div class="col my-2">
+                  <div class="bg-white ms-5 slider-item position-relative shadow py-4 pe-3 ps-4">
+                    <img class="slider-img position-absolute" src="assets/img/slider-2/testimonials-5.jpg" alt="">
+                    <span class="ms-3 d-block fw-bold">Saul Goodman</span>
+                    <span class=" ms-3 text-muted small ">Ceo & Founder</span>
+                    <div class="py-1 ms-3">
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                    </div>
+                    <p><i class="bi bi-quote red-light"></i>Proin iaculis purus consequat sem cure digni ssim donec
+                      porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et.
+                      Maecen aliquam, risus at semper.<i class="bi bi-quote red-light"></i></p>
+                  </div>
+                </div>
+                <div class="col my-2">
+                  <div class="bg-white ms-5 slider-item position-relative shadow py-4 pe-3 ps-4">
+                    <img class="slider-img position-absolute" src="assets/img/slider-2/testimonials-3.jpg" alt="">
+                    <span class="ms-3 d-block fw-bold">Saul Goodman</span>
+                    <span class=" ms-3 text-muted small ">Ceo & Founder</span>
+                    <div class="py-1 ms-3">
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                      <i class="bi bi-star-fill text-warning"></i>
+                    </div>
+                    <p><i class="bi bi-quote red-light"></i>Proin iaculis purus consequat sem cure digni ssim donec
+                      porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et.
+                      Maecen aliquam, risus at semper.<i class="bi bi-quote red-light icon-180"></i></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- end Testimonials -->
+  <!-- start Action -->
+  <!-- <section class="position-relative">
+    <img src="assets/img/cta-bg.jpg" class="Action-item w-100 overflow-hidden" alt="">
+    <div class="container">
+      <span>Call To Action</span>
+      <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+        Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+      </p>
+      <a class="btn" href="">Call To Action</a>
+    </div>
+  </section> -->
+  <!-- end Action -->
+  <!-- start Portfolio -->
+  <section class="py-2">
+    <div class="container">
+      <div class="sec-top py-5">
+        <div class=" d-flex align-items-center">
+          <span class="text-muted small text-uppercase">Portfolio</span>
+          <span class="bg-danger ms-3 my-line"></span>
+        </div>
+        <h2 class="fw-bold ">Check Our Portfolio</h2>
+      </div>
+
+      <div>
+        <!-- Nav tabs -->
+        <ul class="nav nav-tabs justify-content-center fw-bold">
+          <li class="nav-item">
+            <a class="nav-link text-danger active" data-bs-toggle="tab" href="#all">All</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" data-bs-toggle="tab" href="#app">app</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" data-bs-toggle="tab" href="#product">product</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" data-bs-toggle="tab" href="#brandig">brandig</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" data-bs-toggle="tab" href="#books">books</a>
+          </li>
+        </ul>
+
+        <!-- Tab panes -->
+        <div class="tab-content">
+          <div class="tab-pane container active" id="all">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3">
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/app-1.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">app 1</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/product-1.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">product 1</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/branding-1.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">branding 1</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/books-1.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">books 1</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/app-2.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">app 2</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/product-2.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">product 2</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/branding-2.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">branding 2</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/books-2.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">books 2</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/app-3.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">app 3</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/product-3.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">product 3</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/branding-3.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">branding 3</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/books-3.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">books 3</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane container fade" id="app">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3">
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/app-1.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">app 1</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/app-2.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">app 2</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/app-3.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">app 3</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane container fade" id="product">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3">
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/product-1.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">product 1</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/product-2.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">product 2</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/product-3.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">product 3</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane container fade" id="brandig">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3">
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/branding-1.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">branding 1</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/branding-2.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">branding 2</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/branding-3.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">branding 3</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane container fade" id="books">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3">
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/books-1.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">books 1</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/books-2.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">books 2</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col my-2">
+                <div class="card-portfolio bg-white shadow">
+                  <div class="overflow-hidden">
+                    <img class="img-fluid w-100" src="assets/img/portfolio/books-3.jpg" alt="">
+                  </div>
+                  <div class="py-3 px-3">
+                    <a class="text-dark text-decoration-none fw-bold" href="">books 3</a>
+                    <p class="text-muted ">Lorem ipsum, dolor sit amet consectetur</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- end Portfolio -->
+  <!-- start Team -->
+  <section>
+    <div class="container">
+      <div class="sec-top py-5">
+        <div class=" d-flex align-items-center">
+          <span class="text-muted small text-uppercase">Team</span>
+          <span class="bg-danger ms-3 my-line"></span>
+        </div>
+        <h2 class="fw-bold ">Check Our Team</h2>
+      </div>
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 justify-content-center">
+        <div class="col my-3">
+          <div class="team-item overflow-hidden position-relative">
+            <img class="img-fluid" src="assets/img/Team/team-1.jpg" alt="">
+            <div class="Team-item-hover1 d-flex justify-content-center align-items-end position-absolute">
+              <div class="mb-2 text-center">
+                <span class="d-block text-white fw-bold">Walter White</span>
+                <span class="text-muted small">Chief Executive Officer</span>
+              </div>
+            </div>
+            <div class="Team-item-hover2 position-absolute ps-2 py-3">
+              <a href=""><i class="bi bi-twitter-x my-2 fs-5 text-white"></i></a><br>
+              <a class="my-2" href=""><i class="bi bi-facebook my-2 fs-5 text-white"></i></a><br>
+              <a href=""><i class="bi bi-instagram my-2 fs-5 text-white"></i></a><br>
+              <a href=""><i class="bi bi-linkedin my-2 fs-5 text-white"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col my-3">
+          <div class="team-item overflow-hidden position-relative">
+            <img class="img-fluid" src="assets/img/Team/team-2.jpg" alt="">
+            <div class="Team-item-hover1 d-flex justify-content-center align-items-end position-absolute">
+              <div class="mb-2 text-center">
+                <span class="d-block text-white fw-bold">Sarah Jhonson</span>
+                <span class="text-muted small">Product Manager</span>
+              </div>
+            </div>
+            <div class="Team-item-hover2 position-absolute ps-2 py-3">
+              <a href=""><i class="bi bi-twitter-x my-2 fs-5 text-white"></i></a><br>
+              <a class="my-2" href=""><i class="bi bi-facebook my-2 fs-5 text-white"></i></a><br>
+              <a href=""><i class="bi bi-instagram my-2 fs-5 text-white"></i></a><br>
+              <a href=""><i class="bi bi-linkedin my-2 fs-5 text-white"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col my-3">
+          <div class="team-item overflow-hidden position-relative">
+            <img class="img-fluid" src="assets/img/Team/team-3.jpg" alt="">
+            <div class="Team-item-hover1 d-flex justify-content-center align-items-end position-absolute">
+              <div class="mb-2 text-center">
+                <span class="d-block text-white fw-bold">William Anderson</span>
+                <span class="text-muted small">CTO</span>
+              </div>
+            </div>
+            <div class="Team-item-hover2 position-absolute ps-2 py-3">
+              <a href=""><i class="bi bi-twitter-x my-2 fs-5 text-white"></i></a><br>
+              <a class="my-2" href=""><i class="bi bi-facebook my-2 fs-5 text-white"></i></a><br>
+              <a href=""><i class="bi bi-instagram my-2 fs-5 text-white"></i></a><br>
+              <a href=""><i class="bi bi-linkedin my-2 fs-5 text-white"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col my-3">
+          <div class="team-item overflow-hidden position-relative">
+            <img class="img-fluid" src="assets/img/Team/team-4.jpg" alt="">
+            <div class="Team-item-hover1 d-flex justify-content-center align-items-end position-absolute">
+              <div class="mb-2 text-center">
+                <span class="d-block text-white fw-bold">Amanda Jepson</span>
+                <span class="text-muted small">Accountant</span>
+              </div>
+            </div>
+            <div class="Team-item-hover2 position-absolute ps-2 py-3">
+              <a href=""><i class="bi bi-twitter-x my-2 fs-5 text-white"></i></a><br>
+              <a class="my-2" href=""><i class="bi bi-facebook my-2 fs-5 text-white"></i></a><br>
+              <a href=""><i class="bi bi-instagram my-2 fs-5 text-white"></i></a><br>
+              <a href=""><i class="bi bi-linkedin my-2 fs-5 text-white"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- end Team -->
+  <!-- start Pricing -->
+  <section class="py-5">
+    <div class="container">
+      <div class="sec-top py-5">
+        <div class=" d-flex align-items-center">
+          <span class="text-muted small text-uppercase">Pricing</span>
+          <span class="bg-danger ms-3 my-line"></span>
+        </div>
+        <h2 class="fw-bold ">Check Our Pricing</h2>
+      </div>
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 justify-content-center">
+        <div class="col my-3">
+          <div class="shadow py-5 ps-5 rounded">
+            <span class="d-block fw-bold pb-3">Free Plan</span>
+            <div class="position-relative">
+              <span class="text-danger Pricing-span position-absolute fs-5">$</span>
+              <span class="text-danger fs-1 ps-3">0</span>
+              <span class="text-muted">/month</span>
+            </div>
+            <ul class="list-unstyled text-muted pt-3">
+              <li class="my-3"><i class="bi bi-check-lg text-success me-1 fw-bold"></i>Quam adipiscing vitae proin</li>
+              <li class="my-3"><i class="bi bi-check-lg text-success me-1 fw-bold"></i>Nec feugiat nisl pretium</li>
+              <li class="my-3"><i class="bi bi-check-lg text-success me-1 fw-bold"></i>Nulla at volutpat diam uteera
+              </li>
+              <li class="my-3 text-decoration-line-through"><i class="bi bi-x me-2 fw-bold"></i>Pharetra massa massa
+                ultricies</li>
+              <li class="my-3 text-decoration-line-through"><i class="bi bi-x me-1 fw-bold"></i>Massa ultricies mi quis
+                hendrerit</li>
+            </ul>
+            <a class="btn btn-outline-danger px-4 py-2 my-3 fs-6 rounded-1" href="">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="col my-3">
+          <div class="shadow py-5 ps-5 Pricing-item rounded">
+            <span class="d-block fw-bold pb-3">Business Plan</span>
+            <div class="position-relative">
+              <span class="text-danger Pricing-span position-absolute fs-5">$</span>
+              <span class="text-danger fs-1 ps-3">29</span>
+              <span class="text-muted">/month</span>
+            </div>
+            <ul class="list-unstyled text-muted pt-3">
+              <li class="my-3"><i class="bi bi-check-lg text-success me-1 fw-bold"></i>Quam adipiscing vitae proin</li>
+              <li class="my-3"><i class="bi bi-check-lg text-success me-1 fw-bold"></i>Nec feugiat nisl pretium</li>
+              <li class="my-3"><i class="bi bi-check-lg text-success me-1 fw-bold"></i>Nulla at volutpat diam uteera
+              </li>
+              <li class="my-3"><i class="bi bi-check-lg text-success me-1 fw-bold"></i>Pharetra massa massa ultricies
+              </li>
+              <li class="my-3"><i class="bi bi-check-lg text-success me-1 fw-bold"></i>Massa ultricies mi quis hendrerit
+              </li>
+            </ul>
+            <a class="btn btn-danger px-4 py-2 my-3 fs-6 rounded-1" href="">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="col my-3">
+          <div class="shadow py-5 ps-5 rounded">
+            <span class="d-block fw-bold pb-3">Developer Plan</span>
+            <div class="position-relative">
+              <span class="text-danger Pricing-span position-absolute fs-5">$</span>
+              <span class="text-danger fs-1 ps-3">49</span>
+              <span class="text-muted">/month</span>
+            </div>
+            <ul class="list-unstyled text-muted pt-3">
+              <li class="my-3"><i class="bi bi-check-lg text-success me-1 fw-bold"></i>Quam adipiscing vitae proin</li>
+              <li class="my-3"><i class="bi bi-check-lg text-success me-1 fw-bold"></i>Nec feugiat nisl pretium</li>
+              <li class="my-3"><i class="bi bi-check-lg text-success me-1 fw-bold"></i>Nulla at volutpat diam uteera
+              </li>
+              <li class="my-3"><i class="bi bi-check-lg text-success me-1 fw-bold"></i>Pharetra massa massa ultricies
+              </li>
+              <li class="my-3"><i class="bi bi-check-lg text-success me-1 fw-bold"></i>Massa ultricies mi quis hendrerit
+              </li>
+            </ul>
+            <a class="btn btn-outline-danger px-4 py-2 my-3 fs-6 rounded-1" href="">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- end Pricing -->
+  <!-- start Questions -->
+  <section class="py-5">
+    <div class="container">
+      <div class="sec-top py-5">
+        <div class=" d-flex align-items-center">
+          <span class="text-muted small text-uppercase">Frequently Asked Question</span>
+          <span class="bg-danger ms-3 my-line"></span>
+        </div>
+        <h2 class="fw-bold ">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="row row-cols-1 row-cols-md-2 py-4 Questions-item">
+        <div class="col">
+          <div>
+            <p class="fw-bold"><i class="bi bi-question-circle text-danger me-2"></i>Non consectetur a erat nam at
+              lectus urna duis?</p>
+          </div>
+        </div>
+        <div class="col">
+          <div>
+            <p class="small">Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id volutpat lacus laoreet non
+              curabitur gravida. Venenatis lectus magna fringilla urna porttitor rhoncus dolor purus non.</p>
+          </div>
+        </div>
+      </div>
+      <div class="row row-cols-1 row-cols-md-2 py-4 Questions-item">
+        <div class="col">
+          <div>
+            <p class="fw-bold"><i class="bi bi-question-circle text-danger me-2"></i>Feugiat scelerisque varius morbi
+              enim nunc faucibus a pellentesque?</p>
+          </div>
+        </div>
+        <div class="col">
+          <div>
+            <p class="small">Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum velit
+              laoreet id donec ultrices. Fringilla phasellus faucibus scelerisque eleifend donec pretium. Est
+              pellentesque elit ullamcorper dignissim.</p>
+          </div>
+        </div>
+      </div>
+      <div class="row row-cols-1 row-cols-md-2 py-4 Questions-item">
+        <div class="col">
+          <div>
+            <p class="fw-bold"><i class="bi bi-question-circle text-danger me-2"></i>Dolor sit amet consectetur
+              adipiscing elit pellentesque habitant morbi?</p>
+          </div>
+        </div>
+        <div class="col">
+          <div>
+            <p class="small">Eleifend mi in nulla posuere sollicitudin aliquam ultrices sagittis orci. Faucibus pulvinar
+              elementum integer enim. Sem nulla pharetra diam sit amet nisl suscipit. Rutrum tellus pellentesque eu
+              tincidunt. Lectus urna duis convallis convallis tellus.</p>
+          </div>
+        </div>
+      </div>
+      <div class="row row-cols-1 row-cols-md-2 py-4 Questions-item">
+        <div class="col">
+          <div>
+            <p class="fw-bold"><i class="bi bi-question-circle text-danger me-2"></i>Ac odio tempor orci dapibus.
+              Aliquam eleifend mi in nulla?</p>
+          </div>
+        </div>
+        <div class="col">
+          <div>
+            <p class="small">Aperiam itaque sit optio et deleniti eos nihil quidem cumque. Voluptas dolorum accusantium
+              sunt sit enim. Provident consequuntur quam aut reiciendis qui rerum dolorem sit odio. Repellat assumenda
+              soluta sunt pariatur error doloribus fuga.</p>
+          </div>
+        </div>
+      </div>
+      <div class="row row-cols-1 row-cols-md-2 py-4">
+        <div class="col">
+          <div>
+            <p class="fw-bold"><i class="bi bi-question-circle text-danger me-2"></i>Tempus quam pellentesque nec nam
+              aliquam sem et tortor consequat?</p>
+          </div>
+        </div>
+        <div class="col">
+          <div>
+            <p class="small">Molestie a iaculis at erat pellentesque adipiscing commodo. Dignissim suspendisse in est
+              ante in. Nunc vel risus commodo viverra maecenas accumsan. Sit amet nisl suscipit adipiscing bibendum est.
+              Purus gravida quis blandit turpis cursus in</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- end Questions -->
+  <!-- start Contact -->
+  <section class="py-4 bg-gray">
+    <div class="container">
+      <div class="sec-top py-5 roboto">
+        <div class=" d-flex align-items-center">
+          <span class="text-muted small text-uppercase">Contact</span>
+          <span class="bg-danger ms-3 my-line"></span>
+        </div>
+        <h3 class="fw-bold ">NEED HELP? CONTACT US</h3>
+      </div>
+
+      <div class="row row-cols-1 row-cols-md-2">
+        <div class="col my-2">
+          <div class="row">
+            <div class="col col-12 mb-4">
+              <div class="d-flex flex-column justify-content-center align-items-center bg-white shadow pt-4 pb-2">
+                <div class="Contact-item d-flex justify-content-center align-items-center">
+                  <i class="bi bi-geo-alt text-danger fs-4"></i>
+                </div>
+                <span class="fw-bold text-muted my-2">Address</span>
+                <address class="small roboto">A108 Adam Street, New York, NY 535022</address>
+              </div>
+            </div>
+            <div class="col col-6">
+              <div class="d-flex flex-column justify-content-center align-items-center bg-white shadow pt-4 pb-2">
+                <div class="Contact-item d-flex justify-content-center align-items-center">
+                  <i class="bi bi-telephone text-danger fs-4"></i>
+                </div>
+                <span class="fw-bold text-muted my-2">Email Us</span>
+                <address class="small roboto">info@example.com</address>
+              </div>
+            </div>
+            <div class="col col-6">
+              <div class="d-flex flex-column justify-content-center align-items-center bg-white shadow pt-4 pb-2">
+                <div class="Contact-item d-flex justify-content-center align-items-center">
+                  <i class="bi bi bi-envelope text-danger fs-4"></i>
+                </div>
+                <span class="fw-bold text-muted my-2">Call Us</span>
+                <address class="small roboto">+1 5589 55488 55</address>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col my-2 bg-white shadow p-3 px-4">
+          <form action="" class="">
+            <div class="row">
+              <div class="col col-6 my-2">
+                <input type="text" class="form-control rounded-0" placeholder="Your Name">
+              </div>
+              <div class="col col-6 my-2">
+                <input type="email" class="form-control rounded-0" placeholder="Your Email">
+              </div>
+              <div class="col col-12 my-2">
+                <input type="text" class="form-control rounded-0" placeholder="subject">
+              </div>
+              <div class="col col-12 my-2">
+                <textarea name="" id="" rows="5" class="form-control rounded-0" placeholder="massage"></textarea>
+              </div>
+            </div>
+            <div class="d-flex justify-content-center align-items-center">
+              <button type="submit" class="btn btn-danger px-4 mt-3 roboto Contact-button">Send Massage</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- end Contact -->
+  <!-- start bottom -->
+  <footer class="pt-5 bg-black text-white">
+    <div class="container">
+      <div class="row footer-item pb-4">
+        <div class="col-12 col-sm-8 col-md-6 col-lg-4 my-3">
+          <div>
+            <a class="text-white text-decoration-none fw-bold fs-4 mb-4 d-inline-block" href="">Multi</a>
+            <address class="small w-50 pe-5">A108 Adam Street New York, NY 535022</address>
+            <div class="small">
+              <span class="fw-bold">Phone: </span>
+              <span>+1 5589 55488 55</span>
+            </div>
+            <div class="small">
+              <span class="fw-bold">Email: </span>
+              <span>info@example.com</span>
+            </div>
+            <ul class="list-unstyled nav mt-4">
+              <li class="nav-item mx-2"><a
+                  class="nav-link text-white footer-icon-box rounded-circle d-flex justify-content-center align-items-center"
+                  href="">
+                  <i class="bi bi-twitter-x"></i></a>
+              </li>
+              <li class="nav-item mx-2"><a
+                  class="nav-link text-white footer-icon-box rounded-circle d-flex justify-content-center align-items-center"
+                  href="">
+                  <i class="bi bi-facebook"></i></a>
+              </li>
+              <li class="nav-item mx-2"><a
+                  class="nav-link text-white footer-icon-box rounded-circle d-flex justify-content-center align-items-center"
+                  href="">
+                  <i class="bi bi-instagram"></i></a>
+              </li>
+              <li class="nav-item mx-2"><a
+                  class="nav-link text-white footer-icon-box rounded-circle d-flex justify-content-center align-items-center"
+                  href="">
+                  <i class="bi bi-linkedin"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2 my-3">
+          <div>
+            <span class="fw-bold pb-2 d-inline-block">Useful Links</span>
+            <ul class="list-unstyled roboto small">
+              <li class="my-2">
+                <a class="text-decoration-none text-white link-danger small" href="">Home</a>
+              </li>
+              <li class="my-2">
+                <a class="text-decoration-none text-white link-danger small" href="">About Us</a>
+              </li>
+              <li class="my-2">
+                <a class="text-decoration-none text-white link-danger small" href="">Services</a>
+              </li>
+              <li class="my-2">
+                <a class="text-decoration-none text-white link-danger small" href="">Terms of Services</a>
+              </li>
+              <li class="my-2">
+                <a class="text-decoration-none text-white link-danger small" href="">privacy policy</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3 col-lg-2 my-3">
+          <div>
+            <span class="fw-bold pb-2 d-inline-block">Our Services</span>
+            <ul class="list-unstyled roboto small">
+              <li class="my-2">
+                <a class="text-decoration-none text-white link-danger small" href="">Web Design</a>
+              </li>
+              <li class="my-2">
+                <a class="text-decoration-none text-white link-danger small" href="">Web Development</a>
+              </li>
+              <li class="my-2">
+                <a class="text-decoration-none text-white link-danger small" href="">Product Management</a>
+              </li>
+              <li class="my-2">
+                <a class="text-decoration-none text-white link-danger small" href="">Marketing</a>
+              </li>
+              <li class="my-2">
+                <a class="text-decoration-none text-white link-danger small" href="">Graphic Design</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-12 col-sm-8 col-md-6 col-lg-4 my-3">
+          <div>
+            <span class="fw-bold pb-3 d-inline-block">Our Newsletter</span>
+            <p class="small mb-4">Subscribe to our newsletter and receive the latest news about our products and
+              services!</p>
+            <form action="">
+              <div class="input-group">
+                <input type="text" class="form-control bg-transparent" placeholder="Your Email">
+                <button type="submit" class="input-group-text btn btn-danger">Subscribe</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div class="small mt-3 pb-3 d-flex flex-column justify-content-center align-items-center">
+        <span class="small">© Copyright <b>Multi</b> All Rights Reserved</span>
+        <div class="small roboto">
+          <span class="small">Designed by</span>
+          <span class="text-danger small">BootstrapMade</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- end bottom -->
+  <!-- start up link -->
+  <a class="up-link fs-4 position-fixed bg-danger rounded d-flex justify-content-center align-items-center text-decoration-none text-white"
+    href="">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+  <!-- end up link -->
+</body>
+
+</html>

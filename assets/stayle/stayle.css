@@ -1,0 +1,191 @@
+.poppins {
+    font-family: "Poppins", sans-serif;
+}
+
+.raleway {
+    font-family: "Raleway", sans-serif;
+}
+
+.roboto {
+    font-family: "Roboto", sans-serif !important;
+}
+.bg-gray{
+    background-color: #f7f9fd!important;
+}
+.red-light{
+    color: rgb(245, 177, 184);
+}
+::placeholder {
+    color: white;
+    opacity: 1; /* Firefox */
+  }
+  
+  ::-ms-input-placeholder { /* Edge 12 -18 */
+    color: white;
+  }
+/* topic */
+.my-line {
+    width: 150px;
+    height: 1px;
+}
+/* dropdown */
+.my-dropdown:hover .dropdown-menu {
+    display: block !important;
+}
+
+.my-drop .dropdown-menu {
+    display: none !important;
+}
+.h-400{
+    height: 450px;
+}
+.p-100 {
+    padding-top: 250px;
+    padding-bottom: 250px;
+}
+/* header */
+.header_img{
+    background: linear-gradient(rgba(0,0,0,0.95) , rgba(0,0,0,0.95))!important;
+}
+.bg-slide {
+    background: linear-gradient(rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)), url(../img/hero-carousel-3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-color: #000;
+
+
+}
+/* start about */
+.about-icon-box {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: -25px;
+}
+/* start Services */
+.Services-icon {
+    width: 60px;
+    height: 60px;
+    box-shadow: -7px -7px 0px rgb(245, 177, 184);
+    transition-duration: 0.3s;
+    
+}
+.Services-item{
+    border: 1px solid rgb(194, 194, 194);
+    transition-duration: 0.3s;
+    cursor: pointer;
+}
+.Services-item:hover{
+    background-color: #dc3545!important;
+    color: white!important;
+}
+.Services-item:hover .Services-icon{
+    background-color: white!important;
+    color: #dc3545!important;
+}
+/* slider */
+.slider-item img{
+    width: 70px;
+    height: 70px;
+    top: 25px;
+    left: -35px;
+}
+.slider-img{
+    border: 3px solid white;
+}
+.feedback-inicator{
+    bottom: -45px!important;
+}
+.feedback-inicator button{
+    width: 7px!important;
+    height: 7px!important;
+    background-color: #fff!important;
+    border-radius: 50%;
+    border: 2px solid #dc3545!important;
+}
+.feedback-inicator button.active{
+    background-color: #dc3545!important;
+
+}
+.icon-180{
+    transform: rotate(180deg)!important;
+}
+/* Action */
+.Action-item{
+    background-size: cover;
+
+}
+/* portfolio */
+.card-portfolio:hover img{
+    transform: scale(1.1);
+}
+.card-portfolio img{
+    transition-duration: 0.3s;
+}
+/* team */
+.Team-item-hover1{
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition-duration: 0.3;
+    background: linear-gradient(transparent , rgba(0,0,0,0.95));
+}
+.team-item:hover .Team-item-hover1{
+    top: 0;
+}
+.Team-item-hover2{
+    width: 15%;
+    height: 100%;
+    top: 0;
+    left: -15%;
+    background-color: rgba(0, 0, 0, 0.7);
+    transition-duration: 0.3s;
+}
+.team-item:hover .Team-item-hover2{
+    left: 0;
+}
+/* Pricing */
+.Pricing-item{
+    border-top: 4px solid #dc3545;
+}
+.Pricing-span{
+    top: 0;
+}
+/* Questions */
+.Questions-item{
+    border-bottom: 1px solid rgb(210, 209, 209);
+    margin-top: 2%;
+}
+/* Contact */
+.Contact-item{
+    width: 55px;
+    height: 55px;
+    border: 1px dashed #dc3545;
+    border-radius: 50%;
+}
+.Contact-button{
+    border-radius: 30px;
+}
+/* footer */
+.footer-icon-box{
+    width: 37px;
+    height: 37px;
+    border: 1px solid white!important;
+}
+.footer-icon-box:hover{
+    color: #dc3545!important;
+    border-color: #dc3545!important;
+}
+.footer-item{
+    border-bottom: 1px solid white;
+    
+}
+/* up link */
+.up-link{
+    width: 35px;
+    height: 35px;
+    bottom: 15px;
+    right: 15px;
+}
